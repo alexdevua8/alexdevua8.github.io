@@ -1,0 +1,24 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Try On Test</title>
+  </head>
+  <body>
+  
+    <glasson-try-on
+      user-id="524"
+      has-measure-tour="true"
+      mode="live"
+      open="true"
+    ></glasson-try-on>
+  
+    <script type="module" src="https://media.glasses4u.io/build/try-on-ui-v5.esm.js"></script>
+    <script>
+      const urlParams = new URLSearchParams(window.location.search);
+      const glassId = urlParams.get('glassId');
+      if (glassId) {
+        document.querySelector('glasson-try-on').setAttribute('glass-id', glassId);
+      }
+    </script>
+  
+  </body>
+  </html>
